@@ -51,17 +51,35 @@ document.addEventListener("DOMContentLoaded", () => {
             filter_all:
                 "Todos",
 
-            filter_testing:
-                "Testing",
+            filter_apps:
+                "Apps",
 
-            project_placeholder_title:
-                "Proyecto",
+            filter_games:
+                "Juegos",
 
-            project_placeholder_subtitle:
-                "Subtítulo",
+            project_neon_title:
+                "Neon Riders",
 
-            project_placeholder_description:
-                "Descripción",
+            project_game_subtitle:
+                "Juego · Godot",
+
+            project_neon_description:
+                "Juego de motos de luz inspirado en Tron, con modo individual contra bots y multijugador en red local.",
+
+            project_neon_link:
+                "Neon Riders en GitHub",
+
+            project_shopping_title:
+                "Lista de la Compra",
+
+            project_app_subtitle:
+                "Aplicación Android · Kotlin",
+
+            project_shopping_description:
+                "Aplicación Android para crear y gestionar listas de la compra, desarrollada en Kotlin.",
+
+            project_shopping_link:
+                "Lista de la Compra en GitHub",
 
             extra_title:
                 "Extra",
@@ -119,17 +137,35 @@ document.addEventListener("DOMContentLoaded", () => {
             filter_all:
                 "All",
 
-            filter_testing:
-                "Testing",
+            filter_apps:
+                "Apps",
 
-            project_placeholder_title:
-                "Project",
+            filter_games:
+                "Games",
 
-            project_placeholder_subtitle:
-                "Subtitle",
+            project_neon_title:
+                "Neon Riders",
 
-            project_placeholder_description:
-                "Description",
+            project_game_subtitle:
+                "Game · Godot",
+
+            project_neon_description:
+                "Tron-inspired light-cycle game with a single-player mode against bots and local network multiplayer.",
+
+            project_neon_link:
+                "Neon Riders on GitHub",
+
+            project_shopping_title:
+                "Shopping List",
+
+            project_app_subtitle:
+                "Android app · Kotlin",
+
+            project_shopping_description:
+                "Android app for creating and managing shopping lists, developed in Kotlin.",
+
+            project_shopping_link:
+                "Shopping List on GitHub",
 
             extra_title:
                 "Extra",
@@ -198,17 +234,35 @@ document.addEventListener("DOMContentLoaded", () => {
             filter_all:
                 "Tots",
 
-            filter_testing:
-                "Testing",
+            filter_apps:
+                "Apps",
 
-            project_placeholder_title:
-                "Projecte",
+            filter_games:
+                "Jocs",
 
-            project_placeholder_subtitle:
-                "Subtítol",
+            project_neon_title:
+                "Neon Riders",
 
-            project_placeholder_description:
-                "Descripció",
+            project_game_subtitle:
+                "Joc · Godot",
+
+            project_neon_description:
+                "Joc de motos de llum inspirat en Tron, amb mode individual contra bots i multijugador en xarxa local.",
+
+            project_neon_link:
+                "Neon Riders a GitHub",
+
+            project_shopping_title:
+                "Llista de la Compra",
+
+            project_app_subtitle:
+                "Aplicació Android · Kotlin",
+
+            project_shopping_description:
+                "Aplicació Android per crear i gestionar llistes de la compra, desenvolupada en Kotlin.",
+
+            project_shopping_link:
+                "Llista de la Compra a GitHub",
 
             extra_title:
                 "Extra",
@@ -282,6 +336,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
                     element.setAttribute(
                         "title",
+                        translations[language][key]
+                    );
+
+                }
+
+            });
+
+
+        /* ETIQUETAS ACCESIBLES */
+
+        document
+            .querySelectorAll("[data-i18n-aria-label]")
+            .forEach((element) => {
+
+                const key =
+                    element.dataset.i18nAriaLabel;
+
+
+                if (
+                    translations[language][key] !==
+                    undefined
+                ) {
+
+                    element.setAttribute(
+                        "aria-label",
                         translations[language][key]
                     );
 
@@ -383,22 +462,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 projects.forEach((project) => {
 
-                    const technologies =
+                    const category =
                         project
                             .dataset
-                            .technologies
-                            .split(",")
-                            .map(
-                                technology =>
-                                    technology.trim()
-                            );
+                            .category;
 
 
                     if (
                         selectedFilter === "all" ||
-                        technologies.includes(
-                            selectedFilter
-                        )
+                        category === selectedFilter
                     ) {
 
                         project.classList.remove(
