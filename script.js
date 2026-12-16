@@ -8,14 +8,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
         es: {
 
-            main_skill: "Habilidad principal?",
+            main_skill: "Junior developer",
 
             cv_title: "Currículum",
             github_title: "GitHub",
             linkedin_title: "LinkedIn",
 
             about_title: "Sobre mí",
-            about_description: "Descripción",
+            about_description:
+                "Hola, me llamo Kenai y me gusta mucho el desarrollo. Disfruto creando cosas y convirtiendo ideas en realidad.",
 
             technologies_title: "Tecnologías",
 
@@ -25,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Prácticas CFGS DAM",
 
             pontsoft_description:
-                "Desarrollo y testing de un TPV (Terminal Punto de Venta), realizando tareas de testing como tester, además de reparación y mantenimiento de equipos informáticos.",
+                "Desarrollo y testing de un TPV (Terminal Punto de Venta), realizando tareas de testing como tester, además de reparación y mantenimiento de equipos informáticos. La experiencia tuvo una duración aproximada de 500-600 horas.",
 
             inetum_dam_role:
                 "Desarrollo en Appian",
@@ -94,14 +95,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
         en: {
 
-            main_skill: "Main skill?",
+            main_skill: "Junior developer",
 
             cv_title: "Resume",
             github_title: "GitHub",
             linkedin_title: "LinkedIn",
 
             about_title: "About me",
-            about_description: "Description",
+            about_description:
+                "Hi, I'm Kenai, and I really enjoy software development. I love creating things and turning ideas into reality.",
 
             technologies_title: "Technologies",
 
@@ -111,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Higher Degree Internship — DAM",
 
             pontsoft_description:
-                "Development and testing of a POS (Point of Sale) system, performing testing tasks as a tester, as well as computer repair and maintenance.",
+                "Development and testing of a POS (Point of Sale) system, performing testing tasks as a tester, as well as computer repair and maintenance. The internship lasted approximately 500-600 hours.",
 
             inetum_dam_role:
                 "Appian Development",
@@ -181,7 +183,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ca: {
 
             main_skill:
-                "Habilitat principal?",
+                "Desenvolupador júnior",
 
             cv_title:
                 "Currículum",
@@ -196,7 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Sobre mi",
 
             about_description:
-                "Descripció",
+                "Hola, em dic Kenai i m'agrada molt el desenvolupament. Gaudeixo creant coses i convertint idees en realitat.",
 
             technologies_title:
                 "Tecnologies",
@@ -208,7 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Pràctiques CFGS DAM",
 
             pontsoft_description:
-                "Desenvolupament i testing d'un TPV (Terminal Punt de Venda), realitzant tasques de testing com a tester, a més de reparació i manteniment d'equips informàtics.",
+                "Desenvolupament i testing d'un TPV (Terminal Punt de Venda), realitzant tasques de testing com a tester, a més de reparació i manteniment d'equips informàtics. L'experiència va tenir una durada aproximada de 500-600 hores.",
 
             inetum_dam_role:
                 "Desenvolupament en Appian",
