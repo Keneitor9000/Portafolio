@@ -62,10 +62,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Neon Riders",
 
             project_game_subtitle:
-                "Juego · Godot",
+                "Juego web online · Godot",
 
             project_neon_description:
-                "Juego de motos de luz inspirado en Tron, con modo individual contra bots y multijugador en red local.",
+                "Juego de motos de luz inspirado en Tron, con modo individual contra bots y multijugador online desde el navegador.",
+
+            project_neon_play_link:
+                "Jugar a Neon Riders online",
 
             project_neon_link:
                 "Neon Riders en GitHub",
@@ -149,10 +152,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Neon Riders",
 
             project_game_subtitle:
-                "Game · Godot",
+                "Online web game · Godot",
 
             project_neon_description:
-                "Tron-inspired light-cycle game with a single-player mode against bots and local network multiplayer.",
+                "Tron-inspired light-cycle game with a single-player mode against bots and online multiplayer playable in your browser.",
+
+            project_neon_play_link:
+                "Play Neon Riders online",
 
             project_neon_link:
                 "Neon Riders on GitHub",
@@ -246,10 +252,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Neon Riders",
 
             project_game_subtitle:
-                "Joc · Godot",
+                "Joc web en línia · Godot",
 
             project_neon_description:
-                "Joc de motos de llum inspirat en Tron, amb mode individual contra bots i multijugador en xarxa local.",
+                "Joc de motos de llum inspirat en Tron, amb mode individual contra bots i multijugador en línia des del navegador.",
+
+            project_neon_play_link:
+                "Jugar a Neon Riders en línia",
 
             project_neon_link:
                 "Neon Riders a GitHub",
